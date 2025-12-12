@@ -1,0 +1,14 @@
+{
+  "timestamp": "2025-11-08T09:05:57.586006",
+  "database": "test_database",
+  "collections": {
+    "users": "/app/backend/backups/users_20251108_090557.json",
+    "transactions": "/app/backend/backups/transactions_20251108_090557.json",
+    "deposits": "/app/backend/backups/deposits_20251108_090557.json",
+    "withdrawals": "/app/backend/backups/withdrawals_20251108_090557.json",
+    "investments": "/app/backend/backups/investments_20251108_090557.json",
+    "user_tokens": "/app/backend/backups/user_tokens_20251108_090557.json",
+    "orders": "/app/backend/backups/orders_20251108_090557.json",
+    "properties": "/app/backend/backups/properties_20251108_090557.json"
+  }
+}

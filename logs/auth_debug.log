@@ -1,0 +1,747 @@
+
+2025-11-11 11:32:26,424 - INFO - ================================================================================
+2025-11-11 11:32:26,424 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.140.90
+2025-11-11 11:32:26,424 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-11 11:32:26,650 - INFO - ✅ Database connection active
+2025-11-11 11:32:26,877 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-11 11:32:26,877 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-11 11:32:27,120 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-11 11:32:29,546 - INFO - ✅ JWT token GENERATED successfully
+2025-11-11 11:32:29,546 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-11 11:32:29,546 - INFO - ================================================================================
+2025-11-11 11:33:41,202 - INFO - ================================================================================
+2025-11-11 11:33:41,202 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.141
+2025-11-11 11:33:41,202 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-11 11:33:41,439 - INFO - ✅ Database connection active
+2025-11-11 11:33:41,676 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-11 11:33:41,676 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-11 11:33:41,898 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-11 11:33:42,357 - INFO - ✅ JWT token GENERATED successfully
+2025-11-11 11:33:42,358 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-11 11:33:42,358 - INFO - ================================================================================
+2025-11-11 11:34:01,628 - INFO - ================================================================================
+2025-11-11 11:34:01,628 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.140.89
+2025-11-11 11:34:01,628 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-11 11:34:01,866 - INFO - ✅ Database connection active
+2025-11-11 11:34:02,104 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-11 11:34:02,104 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-11 11:34:02,325 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-11 11:34:02,785 - INFO - ✅ JWT token GENERATED successfully
+2025-11-11 11:34:02,785 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-11 11:34:02,785 - INFO - ================================================================================
+2025-11-11 19:15:59,244 - INFO - ================================================================================
+2025-11-11 19:15:59,246 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.130.149
+2025-11-11 19:15:59,246 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-11 19:15:59,487 - INFO - ✅ Database connection active
+2025-11-11 19:15:59,729 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-11 19:15:59,729 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-11 19:15:59,976 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-11 19:16:02,399 - INFO - ✅ JWT token GENERATED successfully
+2025-11-11 19:16:02,399 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-11 19:16:02,399 - INFO - ================================================================================
+2025-11-11 19:48:30,463 - INFO - ================================================================================
+2025-11-11 19:48:30,463 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.129.239
+2025-11-11 19:48:30,463 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-11 19:48:30,702 - INFO - ✅ Database connection active
+2025-11-11 19:48:30,942 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-11 19:48:30,943 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-11 19:48:31,191 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-11 19:48:33,558 - INFO - ✅ JWT token GENERATED successfully
+2025-11-11 19:48:33,558 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-11 19:48:33,558 - INFO - ================================================================================
+2025-11-12 07:46:33,318 - INFO - ================================================================================
+2025-11-12 07:46:33,320 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.135.73
+2025-11-12 07:46:33,320 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 07:46:33,545 - INFO - ✅ Database connection active
+2025-11-12 07:46:33,772 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 07:46:33,772 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 07:46:34,019 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 07:46:36,417 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 07:46:36,418 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 07:46:36,418 - INFO - ================================================================================
+2025-11-12 07:56:49,787 - INFO - ================================================================================
+2025-11-12 07:56:49,788 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-12 07:56:49,788 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 07:56:50,029 - INFO - ✅ Database connection active
+2025-11-12 07:56:50,270 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 07:56:50,270 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 07:56:50,513 - ERROR - ❌ PASSWORD VERIFICATION FAILED for: avinashgoswami786@gmail.com
+2025-11-12 07:56:50,513 - ERROR - Password provided length: 7 chars
+2025-11-12 07:56:52,895 - ERROR - ❌ LOGIN FAILED: Invalid password
+2025-11-12 07:57:01,361 - INFO - ================================================================================
+2025-11-12 07:57:01,362 - INFO - LOGIN ATTEMPT | Email: admin@estatecoin.com | Origin: unknown | IP: 127.0.0.1
+2025-11-12 07:57:01,362 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 07:57:01,601 - INFO - ✅ Database connection active
+2025-11-12 07:57:01,842 - INFO - ✅ User FOUND in database: admin@estatecoin.com | UserID: admin-estatecoin-2025 | Role: admin
+2025-11-12 07:57:01,842 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 07:57:02,063 - ERROR - ❌ PASSWORD VERIFICATION FAILED for: admin@estatecoin.com
+2025-11-12 07:57:02,063 - ERROR - Password provided length: 8 chars
+2025-11-12 07:57:02,522 - ERROR - ❌ LOGIN FAILED: Invalid password
+2025-11-12 09:16:26,976 - INFO - ================================================================================
+2025-11-12 09:16:26,979 - INFO - LOGIN ATTEMPT | Email: test@example.com | Origin: unknown | IP: 127.0.0.1
+2025-11-12 09:16:26,979 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 09:16:27,201 - INFO - ✅ Database connection active
+2025-11-12 09:16:27,423 - WARNING - ❌ User NOT FOUND in database: test@example.com
+2025-11-12 09:16:27,648 - ERROR - ❌ LOGIN FAILED: User does not exist
+2025-11-12 11:13:56,963 - INFO - ================================================================================
+2025-11-12 11:13:56,963 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.136.205
+2025-11-12 11:13:56,963 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:13:57,200 - INFO - ✅ Database connection active
+2025-11-12 11:13:57,437 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:13:57,437 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:13:57,680 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:14:00,054 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:14:00,054 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:14:00,054 - INFO - ================================================================================
+2025-11-12 11:14:04,851 - INFO - ================================================================================
+2025-11-12 11:14:04,851 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.136.213
+2025-11-12 11:14:04,851 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:14:05,088 - INFO - ✅ Database connection active
+2025-11-12 11:14:05,325 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:14:05,325 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:14:05,546 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:14:06,004 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:14:06,004 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:14:06,004 - INFO - ================================================================================
+2025-11-12 11:16:23,782 - INFO - ================================================================================
+2025-11-12 11:16:23,782 - INFO - LOGIN ATTEMPT | Email: test@example.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.79
+2025-11-12 11:16:23,782 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:16:24,006 - INFO - ✅ Database connection active
+2025-11-12 11:16:24,231 - WARNING - ❌ User NOT FOUND in database: test@example.com
+2025-11-12 11:16:24,459 - ERROR - ❌ LOGIN FAILED: User does not exist
+2025-11-12 11:19:03,482 - INFO - ================================================================================
+2025-11-12 11:19:03,482 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.69
+2025-11-12 11:19:03,482 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:19:03,708 - INFO - ✅ Database connection active
+2025-11-12 11:19:03,935 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:19:03,935 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:19:04,176 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:19:06,641 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:19:06,641 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:19:06,641 - INFO - ================================================================================
+2025-11-12 11:19:06,641 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None
+2025-11-12 11:19:30,117 - INFO - ================================================================================
+2025-11-12 11:19:30,117 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.80
+2025-11-12 11:19:30,117 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:19:30,353 - INFO - ✅ Database connection active
+2025-11-12 11:19:30,590 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:19:30,590 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:19:30,812 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:19:31,298 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:19:31,298 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:19:31,298 - INFO - ================================================================================
+2025-11-12 11:19:31,298 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None
+2025-11-12 11:32:52,585 - INFO - ================================================================================
+2025-11-12 11:32:52,585 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.136.90
+2025-11-12 11:32:52,585 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:32:52,821 - INFO - ✅ Database connection active
+2025-11-12 11:32:53,057 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:32:53,057 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:32:53,299 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:32:55,830 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:32:55,831 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:32:55,831 - INFO - ================================================================================
+2025-11-12 11:32:55,831 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:35:28,925 - INFO - ================================================================================
+2025-11-12 11:35:28,925 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.132.82
+2025-11-12 11:35:28,925 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:35:29,162 - INFO - ✅ Database connection active
+2025-11-12 11:35:29,399 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:35:29,399 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:35:29,621 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:35:30,116 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:35:30,116 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:35:30,116 - INFO - ================================================================================
+2025-11-12 11:35:30,116 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:51:24,131 - INFO - ================================================================================
+2025-11-12 11:51:24,132 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.138.17
+2025-11-12 11:51:24,132 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 11:51:24,357 - INFO - ✅ Database connection active
+2025-11-12 11:51:24,583 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 11:51:24,583 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 11:51:24,805 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 11:51:25,304 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 11:51:25,304 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 11:51:25,305 - INFO - ================================================================================
+2025-11-12 11:51:25,305 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 16:39:43,333 - INFO - ================================================================================
+2025-11-12 16:39:43,334 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.208
+2025-11-12 16:39:43,334 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 16:39:43,575 - INFO - ✅ Database connection active
+2025-11-12 16:39:43,816 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-12 16:39:43,816 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 16:39:44,059 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-12 16:39:46,601 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 16:39:46,602 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 16:39:46,602 - INFO - ================================================================================
+2025-11-12 16:39:46,602 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 17:26:28,183 - INFO - ================================================================================
+2025-11-12 17:26:28,184 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.136.90
+2025-11-12 17:26:28,184 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 17:26:28,422 - INFO - ✅ Database connection active
+2025-11-12 17:26:28,661 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 17:26:28,661 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 17:26:28,904 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 17:26:31,351 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 17:26:31,351 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 17:26:31,351 - INFO - ================================================================================
+2025-11-12 17:26:31,351 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 18:23:59,423 - INFO - ================================================================================
+2025-11-12 18:23:59,424 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.79
+2025-11-12 18:23:59,424 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 18:23:59,650 - INFO - ✅ Database connection active
+2025-11-12 18:23:59,875 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 18:23:59,875 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 18:24:00,124 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 18:24:02,640 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 18:24:02,640 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 18:24:02,640 - INFO - ================================================================================
+2025-11-12 18:24:02,640 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 18:24:38,909 - INFO - ================================================================================
+2025-11-12 18:24:38,909 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.138.17
+2025-11-12 18:24:38,910 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-12 18:24:39,136 - INFO - ✅ Database connection active
+2025-11-12 18:24:39,362 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-12 18:24:39,362 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-12 18:24:39,584 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-12 18:24:40,072 - INFO - ✅ JWT token GENERATED successfully
+2025-11-12 18:24:40,072 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-12 18:24:40,072 - INFO - ================================================================================
+2025-11-12 18:24:40,072 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:03:07,573 - INFO - ================================================================================
+2025-11-13 08:03:07,574 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.136.227
+2025-11-13 08:03:07,574 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 08:03:07,815 - INFO - ✅ Database connection active
+2025-11-13 08:03:08,055 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-13 08:03:08,055 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 08:03:08,303 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-13 08:03:10,760 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 08:03:10,760 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:03:10,760 - INFO - ================================================================================
+2025-11-13 08:03:10,760 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:03:28,614 - INFO - ================================================================================
+2025-11-13 08:03:28,614 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.137.80
+2025-11-13 08:03:28,614 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 08:03:28,842 - INFO - ✅ Database connection active
+2025-11-13 08:03:29,068 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 08:03:29,068 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 08:03:29,296 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 08:03:29,760 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 08:03:29,760 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:03:29,760 - INFO - ================================================================================
+2025-11-13 08:03:29,760 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:04:05,676 - INFO - ================================================================================
+2025-11-13 08:04:05,676 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.141.206
+2025-11-13 08:04:05,676 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 08:04:05,916 - INFO - ✅ Database connection active
+2025-11-13 08:04:06,157 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-13 08:04:06,157 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 08:04:06,378 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-13 08:04:06,841 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 08:04:06,841 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 08:04:06,841 - INFO - ================================================================================
+2025-11-13 08:04:06,841 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-13 15:46:06,226 - INFO - ================================================================================
+2025-11-13 15:46:06,227 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.130.170
+2025-11-13 15:46:06,227 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 15:46:06,468 - INFO - ✅ Database connection active
+2025-11-13 15:46:06,710 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 15:46:06,710 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 15:46:06,954 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 15:46:09,455 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 15:46:09,458 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 15:46:09,458 - INFO - ================================================================================
+2025-11-13 15:46:09,458 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 16:20:15,900 - INFO - ================================================================================
+2025-11-13 16:20:15,900 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.137.80
+2025-11-13 16:20:15,900 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 16:20:16,141 - INFO - ✅ Database connection active
+2025-11-13 16:20:16,383 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 16:20:16,383 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 16:20:16,628 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 16:20:19,032 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 16:20:19,035 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 16:20:19,036 - INFO - ================================================================================
+2025-11-13 16:20:19,036 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 16:47:26,918 - INFO - ================================================================================
+2025-11-13 16:47:26,919 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 16:47:26,919 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 16:47:27,158 - INFO - ✅ Database connection active
+2025-11-13 16:47:27,399 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 16:47:27,399 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 16:47:27,645 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 16:47:30,151 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 16:47:30,153 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 16:47:30,153 - INFO - ================================================================================
+2025-11-13 16:47:30,153 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 16:47:38,704 - INFO - ================================================================================
+2025-11-13 16:47:38,704 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 16:47:38,704 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 16:47:38,943 - INFO - ✅ Database connection active
+2025-11-13 16:47:39,183 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 16:47:39,183 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 16:47:39,405 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 16:47:39,892 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 16:47:39,893 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 16:47:39,893 - INFO - ================================================================================
+2025-11-13 16:47:39,893 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 16:51:45,121 - INFO - ================================================================================
+2025-11-13 16:51:45,121 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 16:51:45,121 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 16:51:45,362 - INFO - ✅ Database connection active
+2025-11-13 16:51:45,603 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 16:51:45,603 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 16:51:45,844 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 16:51:48,318 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 16:51:48,318 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 16:51:48,318 - INFO - ================================================================================
+2025-11-13 16:51:48,318 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 16:51:55,637 - INFO - ================================================================================
+2025-11-13 16:51:55,637 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 16:51:55,637 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 16:51:55,878 - INFO - ✅ Database connection active
+2025-11-13 16:51:56,119 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 16:51:56,119 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 16:51:56,346 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 16:51:56,806 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 16:51:56,807 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 16:51:56,807 - INFO - ================================================================================
+2025-11-13 16:51:56,807 - INFO - ✅ Cookie set: domain=current domain, secure=True, samesite=None, origin=unknown
+2025-11-13 19:14:33,436 - INFO - ================================================================================
+2025-11-13 19:14:33,437 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 19:14:33,437 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 19:14:33,664 - INFO - ✅ Database connection active
+2025-11-13 19:14:33,892 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-13 19:14:33,892 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 19:14:34,139 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-13 19:14:36,627 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 19:14:36,627 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-13 19:14:36,628 - INFO - ================================================================================
+2025-11-13 19:14:36,628 - INFO - Cookie domain detection: frontend_url=https://estatecoin.in, origin=unknown
+2025-11-13 19:14:36,628 - INFO - ✅ Production detected via FRONTEND_URL, setting cookie_domain=.estatecoin.in
+2025-11-13 19:14:36,628 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None, origin=unknown
+2025-11-13 19:39:20,743 - INFO - ================================================================================
+2025-11-13 19:39:20,743 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 19:39:20,743 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 19:39:20,969 - INFO - ✅ Database connection active
+2025-11-13 19:39:21,196 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-13 19:39:21,196 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 19:39:21,418 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-13 19:39:21,894 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 19:39:21,894 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-13 19:39:21,894 - INFO - ================================================================================
+2025-11-13 19:39:21,894 - INFO - Cookie domain detection: frontend_url=https://estatecoin.in, origin=unknown
+2025-11-13 19:39:21,894 - INFO - ✅ Production detected via FRONTEND_URL, setting cookie_domain=.estatecoin.in
+2025-11-13 19:39:21,894 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None, origin=unknown
+2025-11-13 20:40:21,850 - INFO - ================================================================================
+2025-11-13 20:40:21,850 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-13 20:40:21,850 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-13 20:40:22,089 - INFO - ✅ Database connection active
+2025-11-13 20:40:22,331 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-13 20:40:22,332 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-13 20:40:22,575 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-13 20:40:24,983 - INFO - ✅ JWT token GENERATED successfully
+2025-11-13 20:40:24,985 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-13 20:40:24,985 - INFO - ================================================================================
+2025-11-13 20:40:24,985 - INFO - Cookie domain detection: frontend_url=https://estatecoin.in, origin=unknown
+2025-11-13 20:40:24,985 - INFO - ✅ Production detected via FRONTEND_URL, setting cookie_domain=.estatecoin.in
+2025-11-13 20:40:24,986 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None, origin=unknown
+2025-11-14 10:12:08,352 - INFO - ================================================================================
+2025-11-14 10:12:08,352 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-14 10:12:08,352 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 10:12:09,768 - INFO - ✅ Database connection active
+2025-11-14 10:12:09,995 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-14 10:12:09,995 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 10:12:10,241 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-14 10:12:12,681 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 10:12:12,681 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-14 10:12:12,681 - INFO - ================================================================================
+2025-11-14 10:12:12,681 - INFO - Cookie domain detection: frontend_url=https://estatecoin.in, origin=unknown
+2025-11-14 10:12:12,681 - INFO - ✅ Production detected via FRONTEND_URL, setting cookie_domain=.estatecoin.in
+2025-11-14 10:12:12,681 - INFO - ✅ Cookie set: domain=.estatecoin.in, secure=True, samesite=None, origin=unknown
+2025-11-14 12:47:25,712 - INFO - ================================================================================
+2025-11-14 12:47:25,713 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.128.32
+2025-11-14 12:47:25,713 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:47:25,936 - INFO - ✅ Database connection active
+2025-11-14 12:47:26,160 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:47:26,161 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:47:26,404 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:47:28,930 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:47:28,930 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-14 12:47:28,930 - INFO - ================================================================================
+2025-11-14 12:48:33,524 - INFO - ================================================================================
+2025-11-14 12:48:33,524 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.128.32
+2025-11-14 12:48:33,524 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:48:33,761 - INFO - ✅ Database connection active
+2025-11-14 12:48:34,000 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:48:34,000 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:48:34,221 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:48:34,706 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:48:34,706 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-14 12:48:34,706 - INFO - ================================================================================
+2025-11-14 12:48:53,429 - INFO - ================================================================================
+2025-11-14 12:48:53,430 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.128.34
+2025-11-14 12:48:53,430 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:48:53,667 - INFO - ✅ Database connection active
+2025-11-14 12:48:53,905 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:48:53,906 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:48:54,130 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:48:54,618 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:48:54,618 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-14 12:48:54,618 - INFO - ================================================================================
+2025-11-14 12:52:12,104 - INFO - ================================================================================
+2025-11-14 12:52:12,104 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.129.14
+2025-11-14 12:52:12,104 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:52:12,342 - INFO - ✅ Database connection active
+2025-11-14 12:52:12,580 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:52:12,580 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:52:12,801 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:52:13,297 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:52:13,297 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 12:52:13,297 - INFO - ================================================================================
+2025-11-14 12:52:23,905 - INFO - ================================================================================
+2025-11-14 12:52:23,905 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.130.8
+2025-11-14 12:52:23,905 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:52:24,143 - INFO - ✅ Database connection active
+2025-11-14 12:52:24,381 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:52:24,381 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:52:24,603 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:52:25,090 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:52:25,090 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 12:52:25,090 - INFO - ================================================================================
+2025-11-14 12:53:10,608 - INFO - ================================================================================
+2025-11-14 12:53:10,608 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.129.34
+2025-11-14 12:53:10,608 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:53:10,846 - INFO - ✅ Database connection active
+2025-11-14 12:53:11,084 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:53:11,084 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:53:11,306 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:53:11,793 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:53:11,793 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 12:53:11,793 - INFO - ================================================================================
+2025-11-14 12:53:41,122 - INFO - ================================================================================
+2025-11-14 12:53:41,122 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.128.32
+2025-11-14 12:53:41,123 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:53:41,360 - INFO - ✅ Database connection active
+2025-11-14 12:53:41,598 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:53:41,599 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:53:41,820 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:53:42,305 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:53:42,305 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-14 12:53:42,305 - INFO - ================================================================================
+2025-11-14 12:54:20,776 - INFO - ================================================================================
+2025-11-14 12:54:20,776 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 10.64.128.32
+2025-11-14 12:54:20,776 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:54:21,015 - INFO - ✅ Database connection active
+2025-11-14 12:54:21,254 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-14 12:54:21,254 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:54:21,476 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-14 12:54:21,970 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:54:21,970 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-14 12:54:21,971 - INFO - ================================================================================
+2025-11-14 12:54:48,389 - INFO - ================================================================================
+2025-11-14 12:54:48,389 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.138.72
+2025-11-14 12:54:48,389 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 12:54:48,627 - INFO - ✅ Database connection active
+2025-11-14 12:54:48,867 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 12:54:48,867 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 12:54:49,094 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 12:54:49,580 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 12:54:49,580 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 12:54:49,580 - INFO - ================================================================================
+2025-11-14 13:02:58,388 - INFO - ================================================================================
+2025-11-14 13:02:58,393 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.138.71
+2025-11-14 13:02:58,393 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:02:58,632 - INFO - ✅ Database connection active
+2025-11-14 13:02:58,871 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:02:58,871 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:02:59,095 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:02:59,593 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:02:59,593 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:02:59,594 - INFO - ================================================================================
+2025-11-14 13:37:36,001 - INFO - ================================================================================
+2025-11-14 13:37:36,002 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.138.72
+2025-11-14 13:37:36,002 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:37:36,241 - INFO - ✅ Database connection active
+2025-11-14 13:37:36,481 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:37:36,481 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:37:36,725 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:37:39,230 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:37:39,230 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:37:39,230 - INFO - ================================================================================
+2025-11-14 13:39:21,677 - INFO - ================================================================================
+2025-11-14 13:39:21,677 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.128.34
+2025-11-14 13:39:21,677 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:39:21,917 - INFO - ✅ Database connection active
+2025-11-14 13:39:22,164 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:39:22,165 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:39:22,387 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:39:22,871 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:39:22,872 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:39:22,872 - INFO - ================================================================================
+2025-11-14 13:39:33,777 - INFO - ================================================================================
+2025-11-14 13:39:33,777 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.138.71
+2025-11-14 13:39:33,777 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:39:34,016 - INFO - ✅ Database connection active
+2025-11-14 13:39:34,256 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:39:34,256 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:39:34,478 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:39:34,961 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:39:34,962 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:39:34,962 - INFO - ================================================================================
+2025-11-14 13:39:43,369 - INFO - ================================================================================
+2025-11-14 13:39:43,369 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.129.34
+2025-11-14 13:39:43,369 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:39:43,609 - INFO - ✅ Database connection active
+2025-11-14 13:39:43,848 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:39:43,849 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:39:44,072 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:39:44,564 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:39:44,564 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:39:44,564 - INFO - ================================================================================
+2025-11-14 13:41:27,621 - INFO - ================================================================================
+2025-11-14 13:41:27,621 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-14 13:41:27,621 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-14 13:41:27,859 - INFO - ✅ Database connection active
+2025-11-14 13:41:28,097 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-14 13:41:28,097 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-14 13:41:28,319 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-14 13:41:28,803 - INFO - ✅ JWT token GENERATED successfully
+2025-11-14 13:41:28,803 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-14 13:41:28,803 - INFO - ================================================================================
+2025-11-17 12:50:41,165 - INFO - ================================================================================
+2025-11-17 12:50:41,169 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 12:50:41,169 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 12:50:41,409 - INFO - ✅ Database connection active
+2025-11-17 12:50:41,651 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 12:50:41,651 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 12:50:41,901 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 12:50:44,423 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 12:50:44,423 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 12:50:44,423 - INFO - ================================================================================
+2025-11-17 12:51:21,721 - INFO - ================================================================================
+2025-11-17 12:51:21,722 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 12:51:21,722 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 12:51:21,962 - INFO - ✅ Database connection active
+2025-11-17 12:51:22,203 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 12:51:22,203 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 12:51:22,425 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 12:51:22,926 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 12:51:22,926 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 12:51:22,926 - INFO - ================================================================================
+2025-11-17 14:00:48,374 - INFO - ================================================================================
+2025-11-17 14:00:48,375 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 14:00:48,375 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 14:00:48,603 - INFO - ✅ Database connection active
+2025-11-17 14:00:48,831 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-17 14:00:48,831 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 14:00:49,083 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-17 14:00:51,590 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 14:00:51,590 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-17 14:00:51,590 - INFO - ================================================================================
+2025-11-17 14:01:07,180 - INFO - ================================================================================
+2025-11-17 14:01:07,180 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 14:01:07,180 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 14:01:07,407 - INFO - ✅ Database connection active
+2025-11-17 14:01:07,635 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 14:01:07,635 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 14:01:07,856 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 14:01:08,344 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 14:01:08,344 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 14:01:08,344 - INFO - ================================================================================
+2025-11-17 14:01:31,675 - INFO - ================================================================================
+2025-11-17 14:01:31,675 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 14:01:31,676 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 14:01:31,903 - INFO - ✅ Database connection active
+2025-11-17 14:01:32,130 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 14:01:32,131 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 14:01:32,352 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 14:01:32,841 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 14:01:32,841 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 14:01:32,841 - INFO - ================================================================================
+2025-11-17 14:05:45,008 - INFO - ================================================================================
+2025-11-17 14:05:45,014 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.132.139
+2025-11-17 14:05:45,014 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 14:05:45,241 - INFO - ✅ Database connection active
+2025-11-17 14:05:45,469 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-17 14:05:45,469 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 14:05:45,699 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-17 14:05:46,199 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 14:05:46,200 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-17 14:05:46,200 - INFO - ================================================================================
+2025-11-17 14:06:09,401 - INFO - ================================================================================
+2025-11-17 14:06:09,401 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 10.64.136.99
+2025-11-17 14:06:09,401 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 14:06:09,628 - INFO - ✅ Database connection active
+2025-11-17 14:06:09,856 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 14:06:09,856 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 14:06:10,079 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 14:06:10,569 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 14:06:10,569 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 14:06:10,569 - INFO - ================================================================================
+2025-11-17 15:01:20,267 - INFO - ================================================================================
+2025-11-17 15:01:20,269 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 15:01:20,269 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 15:01:20,497 - INFO - ✅ Database connection active
+2025-11-17 15:01:20,727 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 15:01:20,727 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 15:01:20,972 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 15:01:23,360 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 15:01:23,361 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 15:01:23,361 - INFO - ================================================================================
+2025-11-17 15:07:22,127 - INFO - ================================================================================
+2025-11-17 15:07:22,127 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 15:07:22,127 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 15:07:22,366 - INFO - ✅ Database connection active
+2025-11-17 15:07:22,606 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 15:07:22,606 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 15:07:22,847 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 15:07:25,358 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 15:07:25,358 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 15:07:25,358 - INFO - ================================================================================
+2025-11-17 15:17:03,777 - INFO - ================================================================================
+2025-11-17 15:17:03,777 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 15:17:03,777 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 15:17:04,003 - INFO - ✅ Database connection active
+2025-11-17 15:17:04,230 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 15:17:04,230 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 15:17:04,473 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 15:17:06,860 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 15:17:06,861 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 15:17:06,863 - INFO - ================================================================================
+2025-11-17 15:18:52,129 - INFO - ================================================================================
+2025-11-17 15:18:52,129 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-17 15:18:52,129 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-17 15:18:52,369 - INFO - ✅ Database connection active
+2025-11-17 15:18:52,611 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-17 15:18:52,611 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-17 15:18:52,852 - INFO - ✅ Password VERIFIED successfully for: whitesoilrealty@gmail.com
+2025-11-17 15:18:55,267 - INFO - ✅ JWT token GENERATED successfully
+2025-11-17 15:18:55,268 - INFO - ✅ LOGIN SUCCESSFUL for: whitesoilrealty@gmail.com | Role: admin | Origin: unknown
+2025-11-17 15:18:55,268 - INFO - ================================================================================
+2025-11-19 11:53:35,342 - INFO - ================================================================================
+2025-11-19 11:53:35,347 - INFO - LOGIN ATTEMPT | Email: test@test.com | Origin: unknown | IP: 127.0.0.1
+2025-11-19 11:53:35,347 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 11:53:40,399 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 20:27:50,594 - INFO - ================================================================================
+2025-11-19 20:27:50,595 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: https://estatecoin.in | IP: 10.64.131.251
+2025-11-19 20:27:50,595 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 20:27:57,364 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 20:28:00,610 - INFO - ================================================================================
+2025-11-19 20:28:00,610 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://estatecoin.in | IP: 10.64.131.251
+2025-11-19 20:28:00,610 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 20:28:07,370 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 20:28:16,656 - INFO - ================================================================================
+2025-11-19 20:28:16,656 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-19 20:28:16,656 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 20:28:17,826 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 21:05:11,388 - INFO - ================================================================================
+2025-11-19 21:05:11,389 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.131.134
+2025-11-19 21:05:11,389 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 21:05:21,333 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 21:08:40,054 - INFO - ================================================================================
+2025-11-19 21:08:40,054 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.131.134
+2025-11-19 21:08:40,054 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 21:08:49,182 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-19 21:09:15,710 - INFO - ================================================================================
+2025-11-19 21:09:15,710 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-19 21:09:15,710 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-19 21:09:19,740 - ERROR - ❌ Database connection failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
+2025-11-20 10:00:38,743 - INFO - ================================================================================
+2025-11-20 10:00:38,744 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-20 10:00:38,744 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-20 10:00:38,971 - INFO - ✅ Database connection active
+2025-11-20 10:00:39,199 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-20 10:00:39,199 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-20 10:00:39,444 - ERROR - ❌ PASSWORD VERIFICATION FAILED for: whitesoilrealty@gmail.com
+2025-11-20 10:00:39,444 - ERROR - Password provided length: 12 chars
+2025-11-20 10:00:41,882 - ERROR - ❌ LOGIN FAILED: Invalid password
+2025-11-20 10:00:49,787 - INFO - ================================================================================
+2025-11-20 10:00:49,787 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-20 10:00:49,787 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-20 10:00:50,014 - INFO - ✅ Database connection active
+2025-11-20 10:00:50,242 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-20 10:00:50,242 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-20 10:00:50,464 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-20 10:00:50,947 - INFO - ✅ JWT token GENERATED successfully
+2025-11-20 10:00:50,950 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-20 10:00:50,951 - INFO - ================================================================================
+2025-11-20 10:00:58,102 - INFO - ================================================================================
+2025-11-20 10:00:58,102 - INFO - LOGIN ATTEMPT | Email: whitesoilrealty@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-20 10:00:58,102 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-20 10:00:58,329 - INFO - ✅ Database connection active
+2025-11-20 10:00:58,557 - INFO - ✅ User FOUND in database: whitesoilrealty@gmail.com | UserID: b4e12738-c4f3-41d8-b508-eb6c58c719a6 | Role: admin
+2025-11-20 10:00:58,557 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-20 10:00:58,779 - ERROR - ❌ PASSWORD VERIFICATION FAILED for: whitesoilrealty@gmail.com
+2025-11-20 10:00:58,779 - ERROR - Password provided length: 12 chars
+2025-11-20 10:00:59,260 - ERROR - ❌ LOGIN FAILED: Invalid password
+2025-11-20 12:21:16,601 - INFO - ================================================================================
+2025-11-20 12:21:16,602 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://auth-flow-repair-31.preview.emergentagent.com | IP: 10.64.129.21
+2025-11-20 12:21:16,602 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-20 12:21:16,827 - INFO - ✅ Database connection active
+2025-11-20 12:21:17,053 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-20 12:21:17,053 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-20 12:21:17,297 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-20 12:21:19,700 - INFO - ✅ JWT token GENERATED successfully
+2025-11-20 12:21:19,700 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://auth-flow-repair-31.preview.emergentagent.com
+2025-11-20 12:21:19,700 - INFO - ================================================================================
+2025-11-20 12:45:35,331 - INFO - ================================================================================
+2025-11-20 12:45:35,331 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-20 12:45:35,331 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-20 12:45:35,556 - INFO - ✅ Database connection active
+2025-11-20 12:45:35,782 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-20 12:45:35,782 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-20 12:45:36,025 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-20 12:45:38,472 - INFO - ✅ JWT token GENERATED successfully
+2025-11-20 12:45:38,472 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-20 12:45:38,472 - INFO - ================================================================================
+2025-11-21 10:38:23,950 - INFO - ================================================================================
+2025-11-21 10:38:23,951 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-21 10:38:23,951 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-21 10:38:24,177 - INFO - ✅ Database connection active
+2025-11-21 10:38:24,405 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-21 10:38:24,405 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-21 10:38:24,650 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-21 10:38:27,191 - INFO - ✅ JWT token GENERATED successfully
+2025-11-21 10:38:27,194 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-21 10:38:27,194 - INFO - ================================================================================
+2025-11-21 13:51:23,089 - INFO - ================================================================================
+2025-11-21 13:51:23,090 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-21 13:51:23,090 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-21 13:51:23,313 - INFO - ✅ Database connection active
+2025-11-21 13:51:23,538 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-21 13:51:23,538 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-21 13:51:23,784 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-21 13:51:26,315 - INFO - ✅ JWT token GENERATED successfully
+2025-11-21 13:51:26,318 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-21 13:51:26,318 - INFO - ================================================================================
+2025-11-21 13:58:36,896 - INFO - ================================================================================
+2025-11-21 13:58:36,896 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 127.0.0.1
+2025-11-21 13:58:36,896 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-21 13:58:37,119 - INFO - ✅ Database connection active
+2025-11-21 13:58:37,343 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-21 13:58:37,343 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-21 13:58:37,567 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-21 13:58:38,065 - INFO - ✅ JWT token GENERATED successfully
+2025-11-21 13:58:38,065 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-21 13:58:38,065 - INFO - ================================================================================
+2025-11-21 15:26:46,466 - INFO - ================================================================================
+2025-11-21 15:26:46,467 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: https://estatecoin.in | IP: 10.64.128.18
+2025-11-21 15:26:46,467 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-21 15:26:46,703 - INFO - ✅ Database connection active
+2025-11-21 15:26:46,940 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-21 15:26:46,940 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-21 15:26:47,187 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-21 15:26:49,670 - INFO - ✅ JWT token GENERATED successfully
+2025-11-21 15:26:49,672 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: https://estatecoin.in
+2025-11-21 15:26:49,672 - INFO - ================================================================================
+2025-11-21 21:37:42,842 - INFO - ================================================================================
+2025-11-21 21:37:42,842 - INFO - LOGIN ATTEMPT | Email: avinashgoswami786@gmail.com | Origin: unknown | IP: 10.64.129.12
+2025-11-21 21:37:42,842 - INFO - Database: estatecoin | JWT_SECRET set: True
+2025-11-21 21:37:43,068 - INFO - ✅ Database connection active
+2025-11-21 21:37:43,294 - INFO - ✅ User FOUND in database: avinashgoswami786@gmail.com | UserID: c8fe5224-84ff-454a-b87a-623f5e53af8a | Role: user
+2025-11-21 21:37:43,294 - INFO - Password hash exists: True | Hash length: 60 chars
+2025-11-21 21:37:43,544 - INFO - ✅ Password VERIFIED successfully for: avinashgoswami786@gmail.com
+2025-11-21 21:37:46,019 - INFO - ✅ JWT token GENERATED successfully
+2025-11-21 21:37:46,022 - INFO - ✅ LOGIN SUCCESSFUL for: avinashgoswami786@gmail.com | Role: user | Origin: unknown
+2025-11-21 21:37:46,022 - INFO - ================================================================================

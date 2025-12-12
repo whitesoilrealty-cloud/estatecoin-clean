@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Admin - Manual Payments</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    th { background: #f4f4f4; }
+    .btn { padding: 6px 10px; cursor: pointer; margin-right: 6px; }
+    .approve { background: #28a745; color: white; border: none; }
+    .reject { background: #dc3545; color: white; border: none; }
+  </style>
+</head>
+<body>
+  <h2>Admin - Manual Deposits & Withdrawals</h2>
+  <div>
+    <label>Admin password: <input id="pwd" type="password" /></label>
+    <button id="loginBtn">Login</button>
+    <span id="tokenInfo"></span>
+  </div>
+  <div id="content" style="display:none;">
+    <h3>Pending Transactions</h3>
+    <button id="refreshBtn">Refresh</button>
+    <table id="txTable">
+      <thead><tr><th>TxId</th><th>User</th><th>Type</th><th>Amount</th><th>Meta</th><th>Action</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+<script>
+let token = null;
+document.getElementById('loginBtn').onclick = async () => {
+  const pwd = document.getElementById('pwd').value;
+  const r = await fetch('/api/admin/login', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ password: pwd }) });
+  const j = await r.json();
+  if (j.token) {
+    token = j.token;
+    document.getElementById('tokenInfo').innerText = 'Logged in';
+    document.getElementById('content').style.display = 'block';
+    loadTxs();
+  } else {
+    alert('login failed');
+  }
+};
+
+document.getElementById('refreshBtn').onclick = loadTxs;
+
+async function loadTxs() {
+  const r = await fetch('/api/admin/txs', { headers: { Authorization: 'Bearer ' + token } });
+  const j = await r.json();
+  const tbody = document.querySelector('#txTable tbody');
+  tbody.innerHTML = '';
+  (j.txs || []).forEach(tx => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${tx.txId}</td><td>${tx.userId}</td><td>${tx.type}</td><td>${tx.amount}</td><td><pre>${JSON.stringify(tx.meta)}</pre></td>`;
+    const td = document.createElement('td');
+    const a = document.createElement('button'); a.innerText='Approve'; a.className='btn approve';
+    a.onclick = async () => { await act(tx.txId, 'approve'); loadTxs(); };
+    const b = document.createElement('button'); b.innerText='Reject'; b.className='btn reject';
+    b.onclick = async () => { await act(tx.txId, 'reject'); loadTxs(); };
+    td.appendChild(a); td.appendChild(b);
+    tr.appendChild(td);
+    tbody.appendChild(tr);
+  });
+}
+
+async function act(id, act) {
+  const url = '/api/admin/txs/' + id + (act==='approve' ? '/approve' : '/reject');
+  const opts = { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type':'application/json' } };
+  if (act === 'reject') opts.body = JSON.stringify({ reason: 'Rejected by admin' });
+  const r = await fetch(url, opts);
+  const j = await r.json();
+  alert(JSON.stringify(j));
+}
+</script>
+</body>
+</html>

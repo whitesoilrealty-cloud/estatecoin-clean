@@ -1,0 +1,13 @@
+{
+  "test_start_time": "2025-11-17T18:29:57.935429+00:00",
+  "backend_url": "https://secure-logout-fix.preview.emergentagent.com/api",
+  "test_categories": [
+    "BASIC TRANSACTION INTEGRITY",
+    "IDEMPOTENCY PROTECTION",
+    "TIMEZONE CONSISTENCY",
+    "DATA CONSISTENCY",
+    "ROLLBACK VERIFICATION",
+    "CONCURRENCY SAFETY",
+    "PRODUCTION READINESS"
+  ]
+}

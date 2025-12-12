@@ -1,0 +1,10 @@
+{
+  "test_completion_time": "2025-11-17T18:33:42.202785+00:00",
+  "backend_url": "https://secure-logout-fix.preview.emergentagent.com/api",
+  "total_tests": 11,
+  "passed_tests": 11,
+  "failed_tests": 0,
+  "critical_failures": 0,
+  "warnings": 1,
+  "production_ready": true
+}

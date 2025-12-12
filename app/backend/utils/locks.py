@@ -1,0 +1,1 @@
+import asyncio\n_user_property_locks={}\ndef get_user_property_lock(u,p): k=f"{u}:{p}"; _user_property_locks.setdefault(k,asyncio.Lock()); return _user_property_locks[k]\n

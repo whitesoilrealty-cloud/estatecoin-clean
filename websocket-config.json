@@ -1,0 +1,13 @@
+{
+  "websocket": {
+    "enabled": true,
+    "paths": [
+      "/ws/trading/*"
+    ],
+    "proxy": {
+      "timeout": 3600,
+      "ping_interval": 30,
+      "ping_timeout": 10
+    }
+  }
+}
